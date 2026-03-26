@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0d1117"/>
+  <rect x="16" y="16" width="480" height="480" rx="64" fill="#161b22"/>
+  <text x="256" y="300" font-size="220" text-anchor="middle" font-family="Arial,sans-serif">&#127947;</text>
+  <text x="256" y="420" font-size="80" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="#60a5fa">M&amp;D</text>
+</svg>
